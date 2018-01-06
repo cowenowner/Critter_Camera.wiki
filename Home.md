@@ -1,6 +1,8 @@
 # Welcome to the Critter_Camera wiki!
 
-I've tried to create an initial version of the code that is stripped down to the essentials so that beginners can get their teeth cut on the Raspberry and with Python. Much of the code is inspired or borrowed from pyimagesearch.com so please check this excellent site out.
+Turn your [Raspberry Pi](https://www.raspberrypi.org/) into an excellent wildlife camera capable of night vision and of using two cameras: a standard raspicam and a usb camera. All of the code is in Python. 
+
+I've tried to create an initial version of the code that is stripped down to the essentials so that beginners can get their teeth cut on the [Raspberry Pi](https://www.raspberrypi.org/) and with Python. Much of the code is inspired or borrowed from pyimagesearch.com so please check this excellent site out.
 
 [Photos from the Critter Camera (and a few other cameras)](https://www.dropbox.com/sh/23swkp64d1wcfy9/AABIgJ83Qq29smxdq_OFzsEwa?dl=0)
 
